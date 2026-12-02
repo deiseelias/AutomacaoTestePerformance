@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Testes de performance com k6
 Este repositório reúne os scripts e resultados do meu trabalho da pós-graduação em testes de performance, executados sobre a API de e-commerce.
 
@@ -74,3 +75,7 @@ No modelo-aberto.js (40 iterações/s, ~70 req/s), não houve falha HTTP (http_r
 Erros: GET /orders e POST /orders
 No modelo-aberto-pedidos.js (20 iterações/s, média de ~52 req/s, 3 requisições por iteração), houve volume relevante de respostas 5xx.
 
+=======
+# AutomacaoTestePerformance
+Repositório para trabalho de conclusão da disciplina Automação de Testes de Performance da pós-gradução em automação de testes
+>>>>>>> d5257fec49c8d9aa017bd9e4533893f4d704c630
